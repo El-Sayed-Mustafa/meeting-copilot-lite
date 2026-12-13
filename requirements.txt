@@ -1,0 +1,13 @@
+PyAudioWPatch==0.2.12.9
+webrtcvad-wheels==2.0.14.post1
+numpy==2.5.4
+httpx==0.28.1
+PySide6==6.12.0
+python-dotenv==1.2.4
+anthropic==2.8.0
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+# GPU for the local Whisper backup (NVIDIA only; without these it runs on the CPU)
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.28.1.4
+pytest==9.2.0

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+copilot.log
+context/profiles/
+context/clients/
+context/state.json
+context/profile.md
+context/client.md
+context/transcripts/
